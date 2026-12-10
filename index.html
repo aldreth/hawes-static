@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en-GB">
     <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>Hawes Silver Band</title>
-        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
         <meta
             content="Hawes Silver Band, which was formed around 1865, fulfils many engagements in Wensleydale every year. It is a typical brass band full of friendly people of all ages. The music is varied and the emphasis is on everyone enjoying music-making."
             name="description"
@@ -30,657 +30,422 @@
         />
         <meta content="https://www.hawessilverband.org.uk" name="twitter:url" />
 
-        <link href="./assets/application.css" media="all" rel="stylesheet" />
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
-        <script>
-            $(document).ready(function () {
-                $("ul.navbar-nav li.scroll").click(function (event) {
-                    event.preventDefault();
-                    $("ul.navbar-nav li").removeClass("active");
-                    $(this).addClass("active");
-                    if (!$(".navbar-collapse").hasClass("collapse"))
-                        $(".navbar-collapse").addClass("collapse");
-                    var target = $(this).children("a").attr("href");
-                    var targetPosition = 0;
-                    if (target != "#home")
-                        targetPosition = $(target).offset().top - 50;
-
-                    $("html, body").animate(
-                        {
-                            scrollTop: targetPosition,
-                        },
-                        1000,
-                    );
-                });
-
-                $(".navbar-toggle").click(function (event) {
-                    event.preventDefault();
-                    $(".navbar-collapse").toggleClass("collapse");
-                });
-            });
-        </script>
+        <link rel="icon" href="./favicon.ico" sizes="32x32" />
+        <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+        <link href="./assets/style.css" rel="stylesheet" />
     </head>
 
     <body id="home">
-        <header>
-            <nav class="navbar navbar-default navbar-fixed-top">
-                <div class="container">
-                    <div class="navbar-header">
-                        <button
-                            class="navbar-toggle"
-                            data-target=".navbar-collapse"
-                            data-toggle="collapse"
-                            type="button"
-                        >
-                            <span class="sr-only">Toggle navigation</span>
-                            <span class="icon-bar"></span>
-                            <span class="icon-bar"></span>
-                            <span class="icon-bar"></span>
-                        </button>
-                        <a
-                            class="navbar-brand"
-                            href="https://hawessilverband.org.uk/"
-                            >Hawes Silver Band</a
-                        >
-                    </div>
-                    <div class="collapse navbar-collapse">
-                        <ul class="nav navbar-nav pull-right">
-                            <li class="scroll active">
-                                <a href="#home">Home</a>
-                            </li>
-                            <li class="scroll">
-                                <a href="#about">About</a>
-                            </li>
-                            <li class="scroll">
-                                <a href="#news">News</a>
-                            </li>
-                            <li class="scroll">
-                                <a href="#next">Concerts &amp; Events</a>
-                            </li>
-                            <li class="scroll">
-                                <a href="#conductor">Conductor</a>
-                            </li>
-                            <li class="scroll">
-                                <a href="#meet-the-band">Meet the Band</a>
-                            </li>
-                            <li class="scroll">
-                                <a href="#contact">Contact</a>
-                            </li>
+        <header class="site-header">
+            <div class="wrap header-inner">
+                <a class="brand" href="https://hawessilverband.org.uk/"
+                    >Hawes Silver Band</a
+                >
+                <details class="menu">
+                    <summary>Menu</summary>
+                    <nav aria-label="Main">
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#news">News</a></li>
+                            <li><a href="#next">Concerts &amp; Events</a></li>
+                            <li><a href="#conductor">Conductor</a></li>
+                            <li><a href="#meet-the-band">Meet the Band</a></li>
+                            <li><a href="#contact">Contact</a></li>
                         </ul>
-                    </div>
-                </div>
-            </nav>
+                    </nav>
+                </details>
+            </div>
         </header>
-        <main>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <h1 class="title">Hawes Silver Band</h1>
-                        <figure class="img-thumbnail">
-                            <img
-                                alt="On%20the%20green%202 2"
-                                src="./assets/on-the-green-2-2.jpg"
-                            />
-                            <figcaption>Photo: Betsy Everett</figcaption>
-                        </figure>
-                    </div>
-                    <div class="col-md-12" id="about">
-                        <h3>About</h3>
+
+        <main class="wrap">
+            <h1 class="title">Hawes Silver Band</h1>
+            <figure class="photo">
+                <img
+                    alt="Hawes Silver Band playing on the green"
+                    src="./assets/on-the-green-2-2.jpg"
+                    width="1170"
+                    height="550"
+                />
+                <figcaption>Photo: Betsy Everett</figcaption>
+            </figure>
+
+            <section id="about" class="prose">
+                <h2>About</h2>
+                <p>
+                    Hawes Silver Band, which was formed about 1865, fulfils
+                    engagements in Wensleydale every year, including the
+                    Semerwater lakeside ecumenical service, and community
+                    events. The annual Christmas Charity concert supports
+                    national, regional and local charity organisations.
+                </p>
+                <p>
+                    The band members travel from places as far afield as
+                    Sedbergh and Leyburn to rehearse on Sunday evenings in the
+                    Market House in Hawes. It is a typical brass band welcoming
+                    friendly players of all ages. The music is very varied and
+                    the emphasis is always on everyone enjoying making music.
+                </p>
+            </section>
+
+            <section id="news">
+                <h2>The Semerwater Ecumenical Service</h2>
+                <div class="media">
+                    <figure class="photo">
+                        <img
+                            loading="lazy"
+                            alt="Hawes Silver Band at the Semerwater service"
+                            src="./assets/semerwater-2019.jpeg"
+                            width="700"
+                            height="500"
+                        />
+                        <figcaption>Photo: Betsy Everett</figcaption>
+                    </figure>
+                    <div class="prose">
                         <p>
-                            Hawes Silver Band, which was formed about 1865,
-                            fulfils engagements in Wensleydale every year,
-                            including the Semerwater lakeside ecumenical
-                            service, and community events. The annual Christmas
-                            Charity concert supports national, regional and
-                            local charity organisations.
-                        </p>
-                        <p>
-                            The band members travel from places as far afield as
-                            Sedbergh and Leyburn to rehearse on Sunday evenings
-                            in the Market House in Hawes. It is a typical brass
-                            band welcoming friendly players of all ages. The
-                            music is very varied and the emphasis is always on
-                            everyone enjoying making music.
+                            A unique event each year on August Bank Holiday
+                            Sunday is a service on the shores of Semerwater,
+                            Wensleydale's only lake, when Hawes Silver Band
+                            plays to accompany the hymns. Inevitably, conditions
+                            vary, and one year the vicar conducted the service
+                            knee-deep in a flooded lake but the picture shows a
+                            more enjoyable occasion!
                         </p>
                     </div>
                 </div>
-            </div>
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12" id="news">
-                        <h3>The Semerwater Ecumenical Service</h3>
-                        <div class="row">
-                            <div class="col-md-4">
-                                <figure class="img-thumbnail">
-                                    <img
-                                        alt="Simon Chorley"
-                                        src="./assets/semerwater-2019.jpeg"
-                                    />
-                                    <figcaption>
-                                        Photo: Betsy Everett
-                                    </figcaption>
-                                </figure>
-                            </div>
-                            <div class="col-md-8">
-                                <p>
-                                    A unique event each year on August Bank
-                                    Holiday Sunday is a service on the shores of
-                                    Semerwater, Wensleydale's only lake, when
-                                    Hawes Silver Band plays to accompany the
-                                    hymns. Inevitably, conditions vary, and one
-                                    year the vicar conducted the service
-                                    knee-deep in a flooded lake but the picture
-                                    shows a more enjoyable occasion!
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-12" id="next">
-                        <h3>Concerts &amp; Events</h3>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Hawes Junction Chapel"
-                                    class="img-thumbnail"
-                                    src="./assets/hawes-junction-chapel.jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Songs of Praise</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Hawes Junction Chapel
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 3 May 2026, 2.30pm
-                                </p>
-                                <p>
-                                    A musical celebration in the upper dale.
-                                    <br />
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Gayle Chapel"
-                                    class="img-thumbnail"
-                                    src="./assets/gayle-chapel-ftu.jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Gayle Camp Service</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Gayle Chapel
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 5 July 2026, 2:00 pm
-                                </p>
-                                <p>
-                                    The band accompanies the hymns for this
-                                    traditional service.
-                                    <br />
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Catterick WAGS Choir"
-                                    class="img-thumbnail"
-                                    src="./assets/wags-choir.jpeg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Cream Tea and Tunes</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Garrison Memorial Church, Catterick Garrison
-                                    DL9 4ES
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Saturday 18 July 2026, 2.00pm
-                                </p>
-                                <p>
-                                    A fun afternoon with the Catterick WAGS
-                                    choir making music with the band and rasing
-                                    funds for Fight Bladder Cancer - and with a
-                                    cream tea as a bonus!
-                                    <br />
-                                    Tickets adult £10, under 16s £5, family
-                                    ticket (2 adults, 2 children) £25.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Bainbridge Green"
-                                    class="img-thumbnail"
-                                    src="./assets/bainbridge-green-1-2014"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Bainbridge Open Air Concert</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Bainbridge Village Green
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 30 August 2026, 1:30 pm
-                                </p>
-                                <p>
-                                    Many people think brass band music sounds
-                                    its best in the open air. Visit lovely
-                                    Bainbridge on August Bank Holiday Sunday and
-                                    enjoy the music.
-                                    <br />
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Semerwater"
-                                    class="img-thumbnail"
-                                    src="./assets/semerwater-ftu.jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Ecumenical Open Air Service</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Semerwater, Wensleydale
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 30 August 2026, 3:00 pm
-                                </p>
-                                <p>
-                                    A unique open air service in a beautiful
-                                    location with the band accompanying the
-                                    hymns. Approach from nearby Countersett.
-                                </p>
-                            </div>
-                        </div>
-                        <!-- <div class="row concert">
-            <div class="col-md-4">
-              <img alt="Hawes%20ftu" class="img-thumbnail" src="./assets/hawes-ftu.jpg">
-            </div>
-            <div class="col-md-8">
-              <h4>Hawes Open Air Concert</h4>
-              <p>
-                <span class="glyphicon glyphicon-map-marker"></span>
-                Hawes Park, at the West side of the town
-              </p>
-              <p>
-                <span class="glyphicon glyphicon-calendar"></span>
-                Monday 31 August 2019, 1:00 pm
-              </p>
-              <p>
-                Another chance to hear the band out of doors. Hawes Park is on
-                the left as you approach the town from the East on A684.
-                <br>
-              </p>
-            </div>
-          </div> -->
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Moorcock Show"
-                                    class="img-thumbnail"
-                                    src="./assets/moorcock-show-ftu.jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Moorcock Show</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Moorcock, West of Hawes
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 6 September 2026, 1:00 pm
-                                </p>
-                                <p>
-                                    A friendly local agricultural show in a
-                                    beautiful setting. The band plays between
-                                    1pm and 2.30. The show opens at 10.30am.
-                                    <br />
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Hawes"
-                                    class="img-thumbnail"
-                                    src="./assets/hawes-ftu(1).jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Churches Together Harvest Celebration</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Hawes Market House
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 20 September 2026, 6:30 pm
-                                </p>
-                                <p>
-                                    A non denominational service for this
-                                    traditional and colourful celebration with
-                                    the band accompanying the hymns.
-                                    <br />
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Hawes"
-                                    class="img-thumbnail"
-                                    src="./assets/poppy-field.jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Remembrance Day Service</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Hawes Parish Church
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 8 November 2026, 10:15 am
-                                </p>
-                                <p>
-                                    Brian Woof, our principal cornet player,
-                                    plays the Last Post and the band accompanies
-                                    the hymns.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Cornet"
-                                    class="img-thumbnail"
-                                    src="./assets/cornet-ftu.jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Christmas Lights Switch on</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Hawes Market Place
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Saturday 5 December 2026, 4:00 pm
-                                </p>
-                                <p>
-                                    Hawes is rightly proud of its cheerful
-                                    Christmas lights and the band enjoys getting
-                                    the Christmas festivities off to a melodious
-                                    and seasonal start.
-                                    <br />
-                                </p>
-                            </div>
-                        </div>
-                        <div class="row concert">
-                            <div class="col-md-4">
-                                <img
-                                    alt="Cornet"
-                                    class="img-thumbnail"
-                                    src="./assets/lights.jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>Bainbridge Christmas Lights</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    Bainbridge
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 6 December, 4.30pm
-                                </p>
-                                <p>
+            </section>
 
+            <section id="next">
+                <h2>Concerts &amp; Events</h2>
+                <div class="concerts">
+                    <article class="concert">
+                        <img
+                            loading="lazy"
+                            alt="Hawes Junction Chapel"
+                            src="./assets/hawes-junction-chapel.jpg"
+                        />
+                        <div>
+                            <h3>Songs of Praise</h3>
+                            <p class="place">Hawes Junction Chapel</p>
+                            <p class="date">Sunday 3 May 2026, 2.30pm</p>
+                            <p>A musical celebration in the upper dale.</p>
+                        </div>
+                    </article>
 
-                                    Each year Bainbridge puts on a great display. See the switch on and enjoy the Band.
-                                    <br />
-                                </p>
-                            </div>
+                    <article class="concert">
+                        <img
+                            loading="lazy"
+                            alt="Gayle Chapel"
+                            src="./assets/gayle-chapel-ftu.jpg"
+                        />
+                        <div>
+                            <h3>Gayle Camp Service</h3>
+                            <p class="place">Gayle Chapel</p>
+                            <p class="date">Sunday 5 July 2026, 2:00 pm</p>
+                            <p>
+                                The band accompanies the hymns for this
+                                traditional service.
+                            </p>
                         </div>
-                        <div class="row concert concert--cancelled">
-                            <div class="col-md-4">
-                                <img
-                                    alt="The Market Hall, Hawes"
-                                    class="img-thumbnail"
-                                    src="./assets/market-house-ftu-(visit-hawes)(1).jpg"
-                                />
-                            </div>
-                            <div class="col-md-8">
-                                <h4>
-                                    <span class="concert__status">Cancelled </span>Hawes Christmas Charity Concert</h4>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-map-marker"
-                                    ></span>
-                                    The Market Hall, Hawes
-                                </p>
-                                <p>
-                                    <span
-                                        class="glyphicon glyphicon-calendar"
-                                    ></span>
-                                    Sunday 20 December, 3:00pm
-                                </p>
-                                <p>
-                                    The band gets into the Christmas spirit and
-                                    helps you to do the same with a concert of
-                                    carols and other seasonal music.
-                                </p>
-                                <p>
-                                    No entry charge but charitable donation
-                                    requested.
-                                </p>
-                            </div>
+                    </article>
+
+                    <article class="concert">
+                        <img
+                            loading="lazy"
+                            alt="Catterick WAGS Choir"
+                            src="./assets/wags-choir.jpeg"
+                        />
+                        <div>
+                            <h3>Cream Tea and Tunes</h3>
+                            <p class="place">
+                                Garrison Memorial Church, Catterick Garrison DL9
+                                4ES
+                            </p>
+                            <p class="date">Saturday 18 July 2026, 2.00pm</p>
+                            <p>
+                                A fun afternoon with the Catterick WAGS choir
+                                making music with the band and raising funds for
+                                Fight Bladder Cancer - and with a cream tea as a
+                                bonus!
+                            </p>
+                            <p>
+                                Tickets adult £10, under 16s £5, family ticket
+                                (2 adults, 2 children) £25.
+                            </p>
                         </div>
-                    </div>
-                    <div class="col-md-12" id="conductor">
-                        <div class="row">
-                            <div class="col-md-8">
-                                <h3>Conductor:</h3>
-                                <h3>
-                                    Stanley Roocroft MBE, LTCL, ACP, CERT Ed.
-                                </h3>
-                                <p>
-                                    Hawes Silver Band’s distinguished conductor,
-                                    Stan Roocroft, was a choral scholar of
-                                    Blackburn Cathedral and a chorister at the
-                                    late Queen’s Coronation. After education and
-                                    teacher training, his first appointment was
-                                    as Head of Music at the Cathedral School in
-                                    Wakefield. Many achievements in this period
-                                    of Stan’s career included conducting the
-                                    annual Schools Music Festival, founding
-                                    Wakefield Youth Band and conducting the
-                                    Yorkshire Youth Band. He was also involved
-                                    in choral and operatic music and was
-                                    appointed Head of Music Services for the
-                                    City of Sheffield Education department.
-                                </p>
-                                <p>
-                                    Stan was conductor of the Wensleydale
-                                    Philharmonic Orchestra for many years. He
-                                    has been an adjudicator at music and band
-                                    festivals for over 45 years within the
-                                    British and International Federation of
-                                    Festivals and has adjudicated and tutored
-                                    for the National Chamber Music Competition
-                                    for Schools Trust.
-                                </p>
-                                <p>
-                                    Stan Roocroft was awarded the MBE in 2005
-                                    for service to the community in North
-                                    Yorkshire. He lives in Gayle, near Hawes,
-                                    with his wife Barbara who, together with
-                                    several of their children, grandchildren and
-                                    great grandchildren, has been involved in
-                                    the musical life of Wensleydale.
-                                </p>
-                            </div>
-                            <div class="col-md-4">
-                                <figure class="img-thumbnail">
-                                    <img
-                                        alt="Stan%20roocroft%201 1"
-                                        src="./assets/stan-roocroft-1-1.jpg"
-                                    />
-                                    <figcaption>
-                                        Photo: Betsy Everett
-                                    </figcaption>
-                                </figure>
-                            </div>
+                    </article>
+
+                    <article class="concert">
+                        <img
+                            loading="lazy"
+                            alt="Bainbridge Green"
+                            src="./assets/bainbridge-green-1-2014"
+                        />
+                        <div>
+                            <h3>Bainbridge Open Air Concert</h3>
+                            <p class="place">Bainbridge Village Green</p>
+                            <p class="date">Sunday 30 August 2026, 1:30 pm</p>
+                            <p>
+                                Many people think brass band music sounds its
+                                best in the open air. Visit lovely Bainbridge on
+                                August Bank Holiday Sunday and enjoy the music.
+                            </p>
                         </div>
-                    </div>
-                    <div class="col-md-12" id="meet-the-band">
-                        <h3>Meet the Band.</h3>
-                        <p>The instrumentalists with Hawes Silver Band are:-</p>
-                        <p>Principal cornet. Brian Woof.</p>
-                        <p>Solo cornet. Alan Woof.</p>
-                        <p>Solo cornet. Richard Downs.</p>
-                        <p>Second cornet. Joy Baggaley.</p>
-                        <p>Second cornet. Martin Wright.</p>
-                        <p>Flugel horn. Sue Woof.</p>
-                        <p>Principal tenor horn. Julie Greenslade.</p>
-                        <p>Second tenor horn. Anne Johnson.</p>
-                        <p>Third tenor horn. Gail Nelson.</p>
-                        <p>Principal tenor trombone. Ian Nelson.</p>
-                        <p>First baritone horn. John Ransom.</p>
-                        <p>Principal euphonium. Roger Iveson.</p>
-                        <p>First euphonium. Moya Flynn.</p>
-                        <p>First E♭ bass. Abbie Rhodes.</p>
-                        <p>Second E♭ bass Gerald Hodgson.</p>
-                        <p>B♭ bass. Ron Snaith.</p>
-                        <p>B♭ bass. Grizz Mason.</p>
-                        <p>Percussion. Simon Greenslade.</p>
-                        <p>Tuned Percussion. Barbara Greenslade.</p>
+                    </article>
+
+                    <article class="concert">
+                        <img loading="lazy" alt="Semerwater" src="./assets/semerwater-ftu.jpg" />
+                        <div>
+                            <h3>Ecumenical Open Air Service</h3>
+                            <p class="place">Semerwater, Wensleydale</p>
+                            <p class="date">Sunday 30 August 2026, 3:00 pm</p>
+                            <p>
+                                A unique open air service in a beautiful
+                                location with the band accompanying the hymns.
+                                Approach from nearby Countersett.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!--
+                    <article class="concert">
+                        <img loading="lazy" alt="Hawes" src="./assets/hawes-ftu.jpg" />
+                        <div>
+                            <h3>Hawes Open Air Concert</h3>
+                            <p class="place">Hawes Park, at the West side of the town</p>
+                            <p class="date">Monday 31 August 2019, 1:00 pm</p>
+                            <p>
+                                Another chance to hear the band out of doors. Hawes Park is on
+                                the left as you approach the town from the East on A684.
+                            </p>
+                        </div>
+                    </article>
+                    -->
+
+                    <article class="concert">
+                        <img
+                            loading="lazy"
+                            alt="Moorcock Show"
+                            src="./assets/moorcock-show-ftu.jpg"
+                        />
+                        <div>
+                            <h3>Moorcock Show</h3>
+                            <p class="place">Moorcock, West of Hawes</p>
+                            <p class="date">Sunday 6 September 2026, 1:00 pm</p>
+                            <p>
+                                A friendly local agricultural show in a
+                                beautiful setting. The band plays between 1pm
+                                and 2.30. The show opens at 10.30am.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="concert">
+                        <img loading="lazy" alt="Hawes" src="./assets/hawes-ftu(1).jpg" />
+                        <div>
+                            <h3>Churches Together Harvest Celebration</h3>
+                            <p class="place">Hawes Market House</p>
+                            <p class="date">
+                                Sunday 20 September 2026, 6:30 pm
+                            </p>
+                            <p>
+                                A non denominational service for this
+                                traditional and colourful celebration with the
+                                band accompanying the hymns.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="concert">
+                        <img loading="lazy" alt="Poppy field" src="./assets/poppy-field.jpg" />
+                        <div>
+                            <h3>Remembrance Day Service</h3>
+                            <p class="place">Hawes Parish Church</p>
+                            <p class="date">Sunday 8 November 2026, 10:15 am</p>
+                            <p>
+                                Brian Woof, our principal cornet player, plays
+                                the Last Post and the band accompanies the
+                                hymns.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="concert">
+                        <img loading="lazy" alt="Cornet" src="./assets/cornet-ftu.jpg" />
+                        <div>
+                            <h3>Christmas Lights Switch on</h3>
+                            <p class="place">Hawes Market Place</p>
+                            <p class="date">Saturday 5 December 2026, 4:00 pm</p>
+                            <p>
+                                Hawes is rightly proud of its cheerful Christmas
+                                lights and the band enjoys getting the Christmas
+                                festivities off to a melodious and seasonal
+                                start.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="concert">
+                        <img loading="lazy" alt="Christmas lights" src="./assets/lights.jpg" />
+                        <div>
+                            <h3>Bainbridge Christmas Lights</h3>
+                            <p class="place">Bainbridge</p>
+                            <p class="date">Sunday 6 December 2026, 4.30pm</p>
+                            <p>
+                                Each year Bainbridge puts on a great display.
+                                See the switch on and enjoy the Band.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="concert concert--cancelled">
+                        <img
+                            loading="lazy"
+                            alt="The Market Hall, Hawes"
+                            src="./assets/market-house-ftu-(visit-hawes)(1).jpg"
+                        />
+                        <div>
+                            <h3>
+                                <span class="concert__status">Cancelled </span
+                                >Hawes Christmas Charity Concert
+                            </h3>
+                            <p class="place">The Market Hall, Hawes</p>
+                            <p class="date">Sunday 20 December 2026, 3:00pm</p>
+                            <p>
+                                The band gets into the Christmas spirit and
+                                helps you to do the same with a concert of
+                                carols and other seasonal music.
+                            </p>
+                            <p>
+                                No entry charge but charitable donation
+                                requested.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="conductor">
+                <h2>Conductor</h2>
+                <div class="media media--right">
+                    <figure class="photo">
+                        <img
+                            loading="lazy"
+                            alt="Stan Roocroft"
+                            src="./assets/stan-roocroft-1-1.jpg"
+                            width="360"
+                            height="420"
+                        />
+                        <figcaption>Photo: Betsy Everett</figcaption>
+                    </figure>
+                    <div class="prose">
+                        <h3>Stanley Roocroft MBE, LTCL, ACP, CERT Ed.</h3>
                         <p>
-                            <br />
+                            Hawes Silver Band’s distinguished conductor, Stan
+                            Roocroft, was a choral scholar of Blackburn
+                            Cathedral and a chorister at the late Queen’s
+                            Coronation. After education and teacher training,
+                            his first appointment was as Head of Music at the
+                            Cathedral School in Wakefield. Many achievements in
+                            this period of Stan’s career included conducting the
+                            annual Schools Music Festival, founding Wakefield
+                            Youth Band and conducting the Yorkshire Youth Band.
+                            He was also involved in choral and operatic music
+                            and was appointed Head of Music Services for the
+                            City of Sheffield Education department.
                         </p>
                         <p>
-                            <strong>Links</strong>
+                            Stan was conductor of the Wensleydale Philharmonic
+                            Orchestra for many years. He has been an adjudicator
+                            at music and band festivals for over 45 years within
+                            the British and International Federation of
+                            Festivals and has adjudicated and tutored for the
+                            National Chamber Music Competition for Schools
+                            Trust.
                         </p>
                         <p>
-                            <a href="http://www.dalesmusic.co.uk/"
-                                >Dales Music</a
+                            Stan Roocroft was awarded the MBE in 2005 for
+                            service to the community in North Yorkshire. He
+                            lives in Gayle, near Hawes, with his wife Barbara
+                            who, together with several of their children,
+                            grandchildren and great grandchildren, has been
+                            involved in the musical life of Wensleydale.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="meet-the-band">
+                <h2>Meet the Band</h2>
+                <p>The instrumentalists with Hawes Silver Band are:</p>
+                <dl class="band-list">
+                    <div><dt>Principal cornet</dt><dd>Brian Woof</dd></div>
+                    <div><dt>Solo cornet</dt><dd>Alan Woof</dd></div>
+                    <div><dt>Solo cornet</dt><dd>Richard Downs</dd></div>
+                    <div><dt>Second cornet</dt><dd>Joy Baggaley</dd></div>
+                    <div><dt>Second cornet</dt><dd>Martin Wright</dd></div>
+                    <div><dt>Flugel horn</dt><dd>Sue Woof</dd></div>
+                    <div><dt>Principal tenor horn</dt><dd>Julie Greenslade</dd></div>
+                    <div><dt>Second tenor horn</dt><dd>Anne Johnson</dd></div>
+                    <div><dt>Third tenor horn</dt><dd>Gail Nelson</dd></div>
+                    <div><dt>Principal tenor trombone</dt><dd>Ian Nelson</dd></div>
+                    <div><dt>First baritone horn</dt><dd>John Ransom</dd></div>
+                    <div><dt>Principal euphonium</dt><dd>Roger Iveson</dd></div>
+                    <div><dt>First euphonium</dt><dd>Moya Flynn</dd></div>
+                    <div><dt>First E♭ bass</dt><dd>Abbie Rhodes</dd></div>
+                    <div><dt>Second E♭ bass</dt><dd>Gerald Hodgson</dd></div>
+                    <div><dt>B♭ bass</dt><dd>Ron Snaith</dd></div>
+                    <div><dt>B♭ bass</dt><dd>Grizz Mason</dd></div>
+                    <div><dt>Percussion</dt><dd>Simon Greenslade</dd></div>
+                    <div><dt>Tuned Percussion</dt><dd>Barbara Greenslade</dd></div>
+                </dl>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Us</h2>
+                <div class="prose">
+                    <p>
+                        The band always welcome anyone to attend rehearsals,
+                        particularly if visitors come along with their band
+                        instruments to join in a rehearsal. The band has spare
+                        instruments for all sections. If you played a brass
+                        instrument before and wish to take it up again, or if
+                        you are a complete beginner of any age, we will be
+                        pleased to assist.
+                    </p>
+                    <p>
+                        To find out more about the band, or to come and join us,
+                        please contact the secretary
+                    </p>
+                </div>
+                <div class="contact">
+                    <ul>
+                        <li class="post">
+                            <address>
+                                Mrs. Sue Woof<br />
+                                Ghyll House, Syle Killington, Sedbergh, Cumbria.
+                                LA10 5EH
+                            </address>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li class="phone">07968 089645</li>
+                        <li class="email">
+                            <a href="mailto:bandswoof@gmail.com"
+                                >bandswoof@gmail.com</a
                             >
-                        </p>
-                    </div>
-                    <div class="col-md-12" id="contact">
-                        <h3>Contact Us</h3>
-                        <p>
-                            The band always welcome anyone to attend rehearsals,
-                            particularly if visitors come along with their band
-                            instruments to join in a rehearsal. The band has
-                            spare instruments for all sections. If you played a
-                            brass instrument before and wish to take it up
-                            again, or if you are a complete beginner of any age,
-                            we will be pleased to assist.
-                            <br />
-                        </p>
-                        <p>
-                            To find out more about the band, or to come and join
-                            us, please contact the secretary
-                        </p>
-
-                        <div class="row">
-                            <div class="col-md-8">
-                                <ul class="list-unstyled">
-                                    <li>
-                                        <span
-                                            class="glyphicon glyphicon-envelope"
-                                        ></span>
-                                        Mrs. Sue Woof
-                                    </li>
-                                    <li>
-                                        <p>
-                                            Ghyll House, Syle Killington,
-                                            Sedburgh, Cumbria. LA10 5EH
-                                            <br />
-                                        </p>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="col-md-4">
-                                <ul class="list-unstyled">
-                                    <li>
-                                        <span
-                                            class="glyphicon glyphicon-phone-alt"
-                                        ></span>
-                                        07968 089645
-                                    </li>
-                                    <li>
-                                        <span
-                                            class="glyphicon glyphicon-send"
-                                        ></span>
-                                        <a href="mailto:bandswoof@gmail.com"
-                                            >bandswoof@gmail.com</a
-                                        >
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
+                        </li>
+                    </ul>
                 </div>
-            </div>
+            </section>
         </main>
+
+        <script>
+            // Close the mobile menu when one of its links is tapped
+            document.querySelector(".menu nav").addEventListener("click", (event) => {
+                if (event.target.closest("a")) event.currentTarget.closest("details").open = false;
+            });
+        </script>
     </body>
 </html>
