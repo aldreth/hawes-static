@@ -433,5 +433,12 @@
                 </div>
             </section>
         </main>
+
+        <script>
+            // Close the mobile menu when one of its links is tapped
+            document.querySelector(".menu nav").addEventListener("click", (event) => {
+                if (event.target.closest("a")) event.currentTarget.closest("details").open = false;
+            });
+        </script>
     </body>
 </html>
